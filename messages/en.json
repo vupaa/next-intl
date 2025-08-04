@@ -1,0 +1,17 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "description": "This is a Next.js app with next-intl setup without i18n routing.",
+    "editText": "Get started by editing",
+    "saveText": "Save and see your changes instantly."
+  },
+  "Navigation": {
+    "deploy": "Deploy now",
+    "docs": "Read our docs"
+  },
+  "Footer": {
+    "learn": "Learn",
+    "examples": "Examples",
+    "goToNext": "Go to nextjs.org →"
+  }
+}
